@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/ProfileCards-classwork/static/css/main.f855e6bc.css",
+    "main.js": "/ProfileCards-classwork/static/js/main.e0dd3e5d.js",
+    "static/js/453.0a6bf6c9.chunk.js": "/ProfileCards-classwork/static/js/453.0a6bf6c9.chunk.js",
+    "static/media/img6.jpg": "/ProfileCards-classwork/static/media/img6.d499e279337004641b3d.jpg",
+    "static/media/img8.jpg": "/ProfileCards-classwork/static/media/img8.8cd56ba81db0756419ab.jpg",
+    "static/media/img12.jpg": "/ProfileCards-classwork/static/media/img12.6bda9b9e346c0d5e5e7f.jpg",
+    "static/media/img11.jpg": "/ProfileCards-classwork/static/media/img11.43b698bd1b631a020229.jpg",
+    "static/media/img4.jpg": "/ProfileCards-classwork/static/media/img4.17052189de7b64398cbc.jpg",
+    "index.html": "/ProfileCards-classwork/index.html",
+    "main.f855e6bc.css.map": "/ProfileCards-classwork/static/css/main.f855e6bc.css.map",
+    "main.e0dd3e5d.js.map": "/ProfileCards-classwork/static/js/main.e0dd3e5d.js.map",
+    "453.0a6bf6c9.chunk.js.map": "/ProfileCards-classwork/static/js/453.0a6bf6c9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.e0dd3e5d.js"
+  ]
+}
